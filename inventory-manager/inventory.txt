@@ -1,0 +1,10 @@
+Claw-Hammer 12 14.99
+Tape-Measure 8 9.49
+Cordless-Drill 3 89.99
+Wood-Screws-100 40 6.25
+Safety-Glasses 15 4.75
+Work-Gloves 4 12.50
+Utility-Knife 20 7.99
+Level-24in 2 19.95
+Paint-Roller 9 8.49
+Extension-Cord 6 21.00

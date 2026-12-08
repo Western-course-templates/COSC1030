@@ -1,4 +1,4 @@
-# Instructions  
+# Integer Array Programming Project
 
 Write a program that prompts the user to enter the number of elements and the numbers themselves to be placed in an integer array that holds a maximum of 50 elements. The program should then prompt the user for an integer which will be searched for in the array using a binary search. Make sure to include the following steps along the way:
 
