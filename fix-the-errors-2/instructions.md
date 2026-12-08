@@ -1,4 +1,4 @@
-# Instructions  
+# Fix the Errors #2 Programming Project
 
 Compile the program. You should get no syntax errors.
 

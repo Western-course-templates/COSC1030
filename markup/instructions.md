@@ -1,4 +1,4 @@
-# Instructions  
+# Markup Programming Project
 
 Write a program that asks the user to enter an item's wholesale cost and its markup percentage. It should then display the item's retail price. For example:
 
@@ -8,4 +8,4 @@ Write a program that asks the user to enter an item's wholesale cost and its mar
 
 The program should have a function named `calculateRetail` that receives the wholesale cost and the markup percentage as arguments and returns the retail price of the item.
 
-Review [Solving the Markup Problem](https://mediaplayer.pearsoncmg.com/assets/gaddis_cpp10e_0603_Solving_the_Markup_Problem) VideoNote. You will see the output you should have for this programming challenge as well as the code. 
+Review [Solving the Markup Problem](https://mediaplayer.pearsoncmg.com/assets/gaddis_cpp10e_0603_Solving_the_Markup_Problem) VideoNote. You will see the output you should have for this programming challenge as well as the code.
